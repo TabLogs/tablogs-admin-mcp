@@ -1,0 +1,8 @@
+{
+  "name": "tablogs-kb",
+  "description": "Search, read, and manage Tablogs Knowledge Base articles directly from Claude. Provides CRUD tools for KB articles and categories.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tablogs"
+  }
+}

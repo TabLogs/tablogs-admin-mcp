@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "tablogs-kb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "${TABLOGS_KB_URL:-http://mcp-alb-stg-1536921365.ap-southeast-2.elb.amazonaws.com/mcp}",
+        "--allow-http",
+        "--header",
+        "Authorization: Bearer ${TABLOGS_KB_TOKEN}"
+      ]
+    }
+  }
+}

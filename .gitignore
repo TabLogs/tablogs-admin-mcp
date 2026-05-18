@@ -1,0 +1,6 @@
+# local user/IDE state — not project-level
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

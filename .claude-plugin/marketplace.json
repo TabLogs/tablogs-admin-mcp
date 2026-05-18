@@ -1,0 +1,13 @@
+{
+  "name": "tablogs",
+  "owner": {
+    "name": "Tablogs"
+  },
+  "plugins": [
+    {
+      "name": "tablogs-kb",
+      "source": "./tablogs-kb",
+      "description": "Search, read, and manage Tablogs Knowledge Base articles directly from Claude."
+    }
+  ]
+}
